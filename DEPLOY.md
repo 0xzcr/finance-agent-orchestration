@@ -43,9 +43,9 @@ gh repo create finance-agent-orchestration --public --source=. --push
 
    | Variable | Value |
    |----------|-------|
-   | `CEREBRAS_API_KEY` | `csk-ke8phxty9d34xp4jkdxjketnyr3d3wxpmvtnmmfey6y2mmk6` |
+   | `CEREBRAS_API_KEY` | Your Cerebras API key |
    | `CEREBRAS_MODEL` | `llama-4-scout-17b-16e-instruct` |
-   | `ALPHA_VANTAGE_API_KEY` | `7M81POUXLKV6HYYE` |
+   | `ALPHA_VANTAGE_API_KEY` | Your Alpha Vantage API key |
    | `KITE_API_KEY` | Your Zerodha API key |
    | `KITE_API_SECRET` | Your Zerodha API secret |
    | `KITE_ACCESS_TOKEN` | (leave empty for now) |
