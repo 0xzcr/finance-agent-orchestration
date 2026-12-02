@@ -118,7 +118,7 @@ async def create_investment_plan(request: InvestmentRequest):
     3. Risk Analyst — stress-tests the plan
     4. Portfolio Advisor — delivers final recommendation
     """
-    if not settings.CEREBRAS_API_KEY:
+    if not settings.CEREBRAS_API_KEY and not settings.OLLAMA_MODEL:
         raise HTTPException(
             status_code=503,
             detail="Cerebras API key not configured. Set CEREBRAS_API_KEY in .env",

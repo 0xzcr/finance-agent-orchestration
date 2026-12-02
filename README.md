@@ -38,6 +38,17 @@ An AI-powered investment planning system with a crew of 4 specialized agents, li
 | **Zerodha Kite** | Indian market data & trading | https://developers.kite.trade |
 | **Alpha Vantage** | Global market data (fallback) | https://www.alphavantage.co/support/#api-key |
 
+### Or run without any LLM key
+
+Set `OLLAMA_MODEL` in `backend/.env` and leave `CEREBRAS_API_KEY` empty, and the crew runs on a local [Ollama](https://ollama.com) model through LiteLLM:
+
+```bash
+OLLAMA_MODEL=qwen2.5:7b          # any model that handles tool calls
+OLLAMA_BASE_URL=http://localhost:11434
+```
+
+Market data still needs a Zerodha or Alpha Vantage key. Without one, the agents see the tools' "key not set" errors and reason without live quotes.
+
 ### 2. Backend Setup
 
 ```bash

@@ -11,6 +11,10 @@ class Settings:
     CEREBRAS_API_KEY: str = os.getenv("CEREBRAS_API_KEY", "")
     CEREBRAS_MODEL: str = os.getenv("CEREBRAS_MODEL", "llama-4-scout-17b-16e-instruct")
 
+    # Local alternative: set OLLAMA_MODEL (e.g. qwen2.5:3b) to run the crew on Ollama, no cloud key
+    OLLAMA_MODEL: str = os.getenv("OLLAMA_MODEL", "")
+    OLLAMA_BASE_URL: str = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
+
     # Zerodha Kite Connect
     KITE_API_KEY: str = os.getenv("KITE_API_KEY", "")
     KITE_API_SECRET: str = os.getenv("KITE_API_SECRET", "")
